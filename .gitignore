@@ -1,0 +1,127 @@
+# ==========================================
+# Build results & Output
+# ==========================================
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ==========================================
+# Visual Studio & IDEs
+# ==========================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# User-specific files
+*.rsuser
+
+# Files built by Visual Studio
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Rider (JetBrains)
+.idea/
+*.sln.iml
+
+# ==========================================
+# NuGet Packages
+# ==========================================
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# ==========================================
+# .NET Core & Artifacts
+# ==========================================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ==========================================
+# User Secrets & Configuration (ERP Security)
+# ==========================================
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+# في مشاريع الـ ERP يفضل عدم رفع الـ appsettings.Production.json لو وجد
+appsettings.Production.json 
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================================
+# Databases (Local Instances)
+# ==========================================
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+log/
+*.log
+
+# ==========================================
+# ERP Uploaded Content & Media (Local Dev)
+# ==========================================
+**/wwwroot/categories/
+**/wwwroot/communities/
+**/wwwroot/uploads/
+**/wwwroot/attachments/
+**/wwwroot/files/
+
+# لاستثناء أي ملفات مؤقتة يتم إنشاؤها أثناء تجربة حركات الـ ERP (مثل فواتير PDF مؤقتة)
+**/wwwroot/temp/*

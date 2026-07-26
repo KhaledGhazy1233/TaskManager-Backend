@@ -1,0 +1,13 @@
+namespace TaskManager.Core.Entites
+{
+    public class Project
+    {
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public string Name { get; set; } = string.Empty;
+        public string? Description { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+        // Navigation Property (One-to-Many Relationship)
+        public ICollection<TaskItem> Tasks { get; set; } = new List<TaskItem>();
+    }
+}
